@@ -28,5 +28,8 @@
     "typescript": "^5",
     "vitest": "^2.1.9"
   },
-  "packageManager": "yarn@4.0.1+sha512.eed77ea7382e7059c7493017f23fb281e0b478027dce10b818c8f03dadb9babc8d526808edee0ccb6d696018860a0ac1854d95287cdd225972992f28fc71539e"
+  "packageManager": "yarn@4.0.1+sha512.eed77ea7382e7059c7493017f23fb281e0b478027dce10b818c8f03dadb9babc8d526808edee0ccb6d696018860a0ac1854d95287cdd225972992f28fc71539e",
+  "resolutions": {
+    "postcss": "8.5.14"
+  }
 }
